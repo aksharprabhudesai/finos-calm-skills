@@ -19,6 +19,7 @@ Always follow `finos/architecture-as-code`'s `.github/pull_request_template.md` 
    - Fill out template checkboxes accurately.
    - Summarize intent, non-obvious design decisions, and technical gotchas concisely. Do not narrate every line of the diff.
    - Link the related issue accurately (or explain why no issue was needed for a small obvious fix).
+   - Keep the PR description in sync whenever review feedback changes the implementation.
 3. **Verification Evidence**
    - State the exact local commands run and confirm the new regression test **failed before the fix** and **passed after**.
    - If `shared/` changed, confirm root `npm test` and `node shared/scripts/check-browser-entry.mjs` were run.

@@ -35,4 +35,5 @@ Check `shared/src/index.ts` before adding local string, path, URL, or ID helpers
 - [ ] No dead defensive branches already enforced upstream.
 - [ ] Exact message assertions in tests (avoid loose `toContain(...)` hiding typos); run real helpers at least once in integration specs.
 - [ ] Nearby JSDoc, `docs/docs/`, `<pkg>/README.md`, and `<pkg>/AGENTS.md` updated when behavior changes.
+- [ ] Readable code and generated outputs: functions are short and easy to scan without clever one-liners, and generated IDs/labels/JSON values stay human-readable (e.g., `svc-https-1`, `svc-https-2` skipping used IDs instead of opaque timestamp strings).
 - [ ] PR title matches `semantic-release` scope accurately (`cli`, `shared`, `calm-models`, `calm-ai`, `calm-widgets`).

@@ -28,7 +28,10 @@ See [references/maintainer-lessons.md](../references/maintainer-lessons.md) for 
    - Check `-SNAPSHOT` vs release ordering (`ResourceVersion.latestRelease`).
    - Check OWASP HTML sanitization side effects on slugs and comparisons.
    - Check Windows path safety (`path.resolve` + `path.isAbsolute(rel) || rel === '..' || rel.startsWith('..' + path.sep)`).
-5. **Cross-Package & Doc Hygiene**
+5. **Readability & Human-Friendly Output**
+   - Flag opaque generated IDs, labels, or JSON values where a readable source-derived name works better (e.g., `svc-https-1`, `svc-https-2` skipping used IDs instead of timestamp-prefixed IDs).
+   - Flag dense/clever inline logic that should be a small named helper, overly verbose comments, or stale PR descriptions after review commits.
+6. **Cross-Package & Doc Hygiene**
    - Changes in `shared/` require root `npm test` and `node shared/scripts/check-browser-entry.mjs`.
    - Flag missing updates in `docs/docs/`, `<pkg>/README.md`, or `<pkg>/AGENTS.md`.
    - Verify Conventional Commit PR title (`<type>(<scope>): <subject>`, <=72 chars).
